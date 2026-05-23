@@ -23,7 +23,7 @@ const Counter = () => {
   const [amount, setAmount] = useState<string>("");
 
   return (
-    <div className="min-h-screen bg-gray-100 flex justify-center items-center px-4 py-8 overflow-y-auto pb-20">
+    <div className="min-h-screen bg-gray-100 flex justify-center items-center px-4 py-8 overflow-y-auto pb-20 md:pb-0">
       <div className="bg-white shadow-xl rounded-2xl p-5 sm:p-8 w-full max-w-md my-auto">
         {/* Heading */}
         <h1 className="text-2xl sm:text-3xl font-bold text-center text-gray-800 mb-6">
